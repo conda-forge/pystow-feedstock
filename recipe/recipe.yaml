@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.6"
+  version: "0.10.7"
   # check an explict version instead of `*`
   python_check_max: "3.15"
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pystow/pystow-${{ version }}.tar.gz
-  sha256: 369a4d13b8ad14038041deacb81511e491e78f856bfb2283bfcd9cb990d2a821
+  sha256: b1e230cea429faa8beb36eefdf3202946835dd8722f3cc4b50cef7eaa7a999c2
 
 build:
   number: 0
